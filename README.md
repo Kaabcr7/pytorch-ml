@@ -8,7 +8,7 @@ This repository contains my implementations, exercises, experiments, notes, and 
 
 | Section | Status |
 |---|---|
-| PyTorch Fundamentals | In progress |
+| PyTorch Fundamentals | Completed |
 | Neural Network Classification | Completed |
 | Computer Vision | Not started |
 | Custom Datasets | Not started |
@@ -35,6 +35,6 @@ Each section contains relevant notebooks, implementations, and notes.
 - Document important concepts and mistakes.
 - Track progress through regular commits.
 
-**Started:** December 2026
+**Started:** June 2026
 
 **Course:** Daniel Bourke — PyTorch for Deep Learning
